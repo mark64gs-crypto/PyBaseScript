@@ -69,7 +69,7 @@
 
 1. Склонируйте репозиторий или скачайте файл скрипта (например, `main.py`):
    ```bash
-   git clone https://github.com/mark64g-crypto/PyBaseScript
+   git clone https://github.com/mark64gs-crypto/PyBaseScript
    cd PyBaseScript
    ```
 
